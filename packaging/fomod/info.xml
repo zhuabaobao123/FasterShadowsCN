@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<fomod>
+  <Name>Faster Shadows - Multi-Language Menu</Name>
+  <Author>translation patch</Author>
+  <Version>1.0.0</Version>
+  <Description>Runtime multi-language menu translation for Faster Shadows. The original DLL and INI are not modified. Choose your language during installation.</Description>
+</fomod>

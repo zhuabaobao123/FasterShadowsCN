@@ -1,0 +1,6 @@
+.xmake/
+build/
+dist/
+.vs/
+*.user
+*.suo
