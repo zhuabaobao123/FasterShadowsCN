@@ -45,9 +45,10 @@ Installation
 Install with Mod Organizer 2 or Vortex and select your language in the FOMOD
 installer.
 
-Manual installation: copy SKSE/Plugins/FasterShadowsCN.dll to
-Data/SKSE/Plugins, then copy Languages/<Language>/FasterShadowsCN.json to
-Data/SKSE/Plugins/FasterShadowsCN.json.
+Manual installation: copy core/SKSE/Plugins/FasterShadowsCN.dll to
+Data/SKSE/Plugins, then copy lang/<code>/SKSE/Plugins/FasterShadowsCN.json to
+Data/SKSE/Plugins/FasterShadowsCN.json. Language codes: en, zh-CN, zh-TW, ja,
+ko, ru, de, fr, es.
 
 Notes
 -----

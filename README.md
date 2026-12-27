@@ -50,8 +50,8 @@ Install the archive with Mod Organizer 2 or Vortex and choose a language in the 
 
 Manual installation:
 
-1. Copy `SKSE/Plugins/FasterShadowsCN.dll` (and optionally `FasterShadowsCN.pdb`) to `Data/SKSE/Plugins`.
-2. Copy `Languages/<Language>/FasterShadowsCN.json` to `Data/SKSE/Plugins/FasterShadowsCN.json`.
+1. Copy `core/SKSE/Plugins/FasterShadowsCN.dll` (and optionally `FasterShadowsCN.pdb`) to `Data/SKSE/Plugins`.
+2. Copy `lang/<code>/SKSE/Plugins/FasterShadowsCN.json` to `Data/SKSE/Plugins/FasterShadowsCN.json`. Language codes: `en`, `zh-CN`, `zh-TW`, `ja`, `ko`, `ru`, `de`, `fr`, `es`.
 
 The log is written to `Documents/My Games/Skyrim Special Edition/SKSE/FasterShadowsCN.log`.
 
@@ -81,6 +81,13 @@ powershell -NoProfile -ExecutionPolicy Bypass -File tools\package.ps1
 ```
 
 The archive is written to `dist\FasterShadowsCN-MultiLanguage-1.0.0.zip`.
+
+Release archive layout:
+
+- `fomod/` — ModConfig5.0 installer metadata
+- `core/` — DLL, PDB and documentation installed for every language
+- `lang/<code>/SKSE/Plugins/` — per-language JSON files
+- `Source/` — complete source code and license files
 
 ## Third-Party Components
 

@@ -64,6 +64,9 @@ v16.7.0-all-msvc 目录：
 打包多语言 FOMOD 安装包：
   powershell -NoProfile -ExecutionPolicy Bypass -File tools\package.ps1
 
+FOMOD 包结构为 fomod/、core/、lang/<code>/SKSE/Plugins/ 和 Source/，
+语言单选会只安装一份 lang/<code>/SKSE/Plugins/FasterShadowsCN.json。
+
 nlohmann/json v3.12.0 单头文件已随源码置于 include\nlohmann\json.hpp，
 其 MIT 许可位于 third_party\nlohmann-json\LICENSE.MIT。
 
